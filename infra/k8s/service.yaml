@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: heuristic-brahmagupta-2417628c1c-srv
+  namespace: apps-prod
+spec:
+  selector:
+    app: heuristic-brahmagupta-2417628c1c
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
